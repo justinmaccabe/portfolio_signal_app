@@ -1,0 +1,12 @@
+ticker,quantity,cost_basis,asset_class
+EEM,322,58.68,ETF_EM_Equity
+QMOM,272,67.71,ETF_US_Momentum
+AVUV,151,106.26,ETF_SmallCap_Value
+EFA,154,97.46,ETF_Intl_Equity
+HYG,109,79.67,ETF_HighYield_Bond
+QUAL,38,196.22,ETF_US_Quality
+SCHP,199,26.77,ETF_TIPS
+DBMF,99,30.7,ETF_ManagedFutures
+KMLM,91,27.87,ETF_ManagedFutures
+IEF,26,95.99,ETF_Treasury
+SPY,3,667.25,ETF_US_Equity
